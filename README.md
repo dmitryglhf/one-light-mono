@@ -2,6 +2,8 @@
 
 A minimal Zed theme based on [One Light](https://github.com/zed-industries/zed/tree/main/assets/themes/one) with syntax highlighting stripped away. Code reads as plain black text — like a printed manuscript — while everything else (panels, terminal, gutter, Git indicators) keeps the familiar One Light feel.
 
+![One Light Mono preview](https://raw.githubusercontent.com/dmitryglhf/one-light-mono/main/screenshots/preview.png)
+
 ## What's different from One Light
 
 | | One Light | One Light Mono |
